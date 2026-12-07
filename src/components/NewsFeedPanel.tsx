@@ -226,7 +226,7 @@ export default function NewsFeedPanel({
       )}
 
       {/* Feed Body */}
-      <div className="flex-1 overflow-y-auto p-3 space-y-2.5">
+      <div className="flex-1 overflow-y-auto p-3 space-y-2.5 lg:max-h-none">
         {isLoading && tab !== "saved" ? (
           <div className="space-y-2.5">
             {[1, 2, 3, 4].map((n) => (

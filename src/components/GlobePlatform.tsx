@@ -345,7 +345,7 @@ export default function GlobePlatform() {
   }, [filteredArticles]);
 
   return (
-    <div className="flex h-dvh w-full flex-col overflow-hidden bg-[#050914] text-slate-100">
+    <div className="flex min-h-dvh w-full flex-col bg-[#050914] text-slate-100 lg:h-dvh lg:overflow-hidden">
       <TopNav
         searchInput={searchInput}
         onSearchInputChange={setSearchInput}
@@ -370,9 +370,9 @@ export default function GlobePlatform() {
       />
 
       {/* Main Workspace: 3D Globe + Right Intelligence Feed */}
-      <main className="relative flex flex-1 flex-col lg:flex-row min-h-0 overflow-hidden">
+      <main className="relative flex flex-1 flex-col lg:flex-row min-h-0 lg:overflow-hidden">
         {/* 3D Globe Viewport */}
-        <section className="relative h-[50dvh] lg:h-full lg:flex-1 min-w-0">
+        <section className="relative aspect-square w-full lg:aspect-auto lg:h-full lg:flex-1 min-w-0 shrink-0">
           {/* Floating Telemetry Overview Card */}
           <div className="pointer-events-none absolute top-4 left-4 z-10 hidden sm:flex flex-col gap-1.5 rounded-xl border border-white/10 bg-slate-950/75 px-3.5 py-2.5 backdrop-blur-md">
             <div className="flex items-center gap-2 text-[11px] font-semibold text-slate-200">
@@ -419,7 +419,7 @@ export default function GlobePlatform() {
         </section>
 
         {/* Right Feed Drawer */}
-        <section className="h-[50dvh] lg:h-full lg:w-[430px] xl:w-[470px] shrink-0 min-h-0">
+        <section className="h-auto lg:h-full lg:w-[430px] xl:w-[470px] shrink-0 min-h-0">
           <NewsFeedPanel
             articles={filteredArticles}
             savedArticles={savedArticles}
